@@ -1,16 +1,11 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- */
-
 package com.mycompany.veterinariaeft;
 
-/**
- *
- * @author grecco
- */
+import view.Menu;
+
 public class VeterinariaEFT {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        Menu menu=new Menu();
+        menu.setVisible(true);
     }
 }
