@@ -1,20 +1,10 @@
 package view;
 
-import java.awt.BorderLayout;
-import java.awt.GridLayout;
 import java.time.LocalDate;
 import java.time.format.DateTimeParseException;
 import java.util.ArrayList;
-import javax.swing.JButton;
-import javax.swing.JCheckBox;
-import javax.swing.JComboBox;
-import javax.swing.JLabel;
 import javax.swing.JOptionPane;
-import javax.swing.JPanel;
-import javax.swing.JScrollPane;
-import javax.swing.JTabbedPane;
 import javax.swing.JTable;
-import javax.swing.JTextField;
 import javax.swing.table.DefaultTableModel;
 import controller.AtencionController;
 import controller.DuenoController;
@@ -26,75 +16,10 @@ import model.Mascota;
 import model.Perro;
 
 public class Menu extends javax.swing.JFrame {
-    // Variables declaration - do not modify//GEN-BEGIN:variables
-    private JTabbedPane tabsMenu;
-    private JPanel panelDuenos;
-    private JPanel panelMascotas;
-    private JPanel panelAtenciones;
-    private JPanel panelCamposDueno;
-    private JPanel panelBotonesDueno;
-    private JPanel panelCamposMascota;
-    private JPanel panelAccionesMascota;
-    private JPanel panelBotonesMascota;
-    private JPanel panelFiltro;
-    private JPanel panelCamposAtencion;
-    private JPanel panelBotonesAtencion;
-    private JLabel lblIdDueno;
-    private JLabel lblNombreDueno;
-    private JLabel lblTelefono;
-    private JLabel lblEmail;
-    private JLabel lblIdMascota;
-    private JLabel lblNombreMascota;
-    private JLabel lblEdad;
-    private JLabel lblTipo;
-    private JLabel lblTamano;
-    private JLabel lblInterior;
-    private JLabel lblDueno;
-    private JLabel lblFiltroDueno;
-    private JLabel lblIdAtencion;
-    private JLabel lblFecha;
-    private JLabel lblMotivo;
-    private JLabel lblCosto;
-    private JLabel lblMascota;
-    private JTextField txtIdDueno;
-    private JTextField txtNombreDueno;
-    private JTextField txtTelefono;
-    private JTextField txtEmail;
-    private JButton btnAgregarDueno;
-    private JButton btnBuscarDueno;
-    private JButton btnEliminarDueno;
-    private JButton btnActualizarDueno;
-    private JTable tablaDuenos;
-    private JScrollPane scrollDuenos;
-    private JTextField txtIdMascota;
-    private JTextField txtNombreMascota;
-    private JTextField txtEdad;
-    private JComboBox<String> cmbTipo;
-    private JComboBox<String> cmbTamano;
-    private JCheckBox chkInterior;
-    private JComboBox<Dueno> cmbDueno;
-    private JButton btnAgregarMascota;
-    private JButton btnBuscarMascota;
-    private JButton btnEliminarMascota;
-    private JButton btnActualizarMascota;
-    private JTable tablaMascotas;
-    private JScrollPane scrollMascotas;
-    private JComboBox<Dueno> cmbFiltroDueno;
-    private JButton btnFiltrar;
-    private JTextField txtIdAtencion;
-    private JTextField txtFecha;
-    private JTextField txtMotivo;
-    private JTextField txtCosto;
-    private JComboBox<Mascota> cmbMascota;
-    private JButton btnAgregarAtencion;
-    private JButton btnBuscarAtencion;
-    private JButton btnEliminarAtencion;
-    private JButton btnActualizarAtencion;
-    private JButton btnHistorialMascota;
-    private JButton btnMostrarTodasAtenciones;
-    private JTable tablaAtenciones;
-    private JScrollPane scrollAtenciones;
-    // End of variables declaration//GEN-END:variables
+
+    private final DuenoController duenoController = new DuenoController();
+    private final MascotaController mascotaController = new MascotaController();
+    private final AtencionController atencionController = new AtencionController();
 
     public Menu() {
         initComponents();
@@ -108,95 +33,408 @@ public class Menu extends javax.swing.JFrame {
         setLocationRelativeTo(null);
     }
 
-    private final DuenoController duenoController = new DuenoController();
-    private final MascotaController mascotaController = new MascotaController();
-    private final AtencionController atencionController = new AtencionController();
+    @SuppressWarnings("unchecked")
+    // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
+    private void initComponents() {
 
-    private void configurarMenu() {
+        tabsMenu = new javax.swing.JTabbedPane();
+        panelDuenos = new javax.swing.JPanel();
+        panelCamposDueno = new javax.swing.JPanel();
+        lblIdDueno = new javax.swing.JLabel();
+        txtIdDueno = new javax.swing.JTextField();
+        lblNombreDueno = new javax.swing.JLabel();
+        txtNombreDueno = new javax.swing.JTextField();
+        lblTelefono = new javax.swing.JLabel();
+        txtTelefono = new javax.swing.JTextField();
+        lblEmail = new javax.swing.JLabel();
+        txtEmail = new javax.swing.JTextField();
+        panelBotonesDueno = new javax.swing.JPanel();
+        btnAgregarDueno = new javax.swing.JButton();
+        btnBuscarDueno = new javax.swing.JButton();
+        btnEliminarDueno = new javax.swing.JButton();
+        btnActualizarDueno = new javax.swing.JButton();
+        scrollDuenos = new javax.swing.JScrollPane();
+        tablaDuenos = new javax.swing.JTable();
+        panelMascotas = new javax.swing.JPanel();
+        panelCamposMascota = new javax.swing.JPanel();
+        lblIdMascota = new javax.swing.JLabel();
+        txtIdMascota = new javax.swing.JTextField();
+        lblNombreMascota = new javax.swing.JLabel();
+        txtNombreMascota = new javax.swing.JTextField();
+        lblEdad = new javax.swing.JLabel();
+        txtEdad = new javax.swing.JTextField();
+        lblTipo = new javax.swing.JLabel();
+        cmbTipo = new javax.swing.JComboBox<>();
+        lblTamano = new javax.swing.JLabel();
+        cmbTamano = new javax.swing.JComboBox<>();
+        lblInterior = new javax.swing.JLabel();
+        chkInterior = new javax.swing.JCheckBox();
+        lblDueno = new javax.swing.JLabel();
+        cmbDueno = new javax.swing.JComboBox<>();
+        panelAccionesMascota = new javax.swing.JPanel();
+        panelBotonesMascota = new javax.swing.JPanel();
+        btnAgregarMascota = new javax.swing.JButton();
+        btnBuscarMascota = new javax.swing.JButton();
+        btnEliminarMascota = new javax.swing.JButton();
+        btnActualizarMascota = new javax.swing.JButton();
+        panelFiltro = new javax.swing.JPanel();
+        lblFiltroDueno = new javax.swing.JLabel();
+        cmbFiltroDueno = new javax.swing.JComboBox<>();
+        btnFiltrar = new javax.swing.JButton();
+        scrollMascotas = new javax.swing.JScrollPane();
+        tablaMascotas = new javax.swing.JTable();
+        panelAtenciones = new javax.swing.JPanel();
+        panelCamposAtencion = new javax.swing.JPanel();
+        lblIdAtencion = new javax.swing.JLabel();
+        txtIdAtencion = new javax.swing.JTextField();
+        lblFecha = new javax.swing.JLabel();
+        txtFecha = new javax.swing.JTextField();
+        lblMotivo = new javax.swing.JLabel();
+        txtMotivo = new javax.swing.JTextField();
+        lblCosto = new javax.swing.JLabel();
+        txtCosto = new javax.swing.JTextField();
+        lblMascota = new javax.swing.JLabel();
+        cmbMascota = new javax.swing.JComboBox<>();
+        panelBotonesAtencion = new javax.swing.JPanel();
+        btnAgregarAtencion = new javax.swing.JButton();
+        btnBuscarAtencion = new javax.swing.JButton();
+        btnEliminarAtencion = new javax.swing.JButton();
+        btnActualizarAtencion = new javax.swing.JButton();
+        btnHistorialMascota = new javax.swing.JButton();
+        btnMostrarTodasAtenciones = new javax.swing.JButton();
+        scrollAtenciones = new javax.swing.JScrollPane();
+        tablaAtenciones = new javax.swing.JTable();
+
+        panelDuenos.setLayout(new java.awt.BorderLayout());
+
+        panelCamposDueno.setLayout(new java.awt.GridLayout(4, 2));
+
+        lblIdDueno.setText("ID");
+        panelCamposDueno.add(lblIdDueno);
+
+        txtIdDueno.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                txtIdDuenoActionPerformed(evt);
+            }
+        });
+        panelCamposDueno.add(txtIdDueno);
+
+        lblNombreDueno.setText("Nombre");
+        panelCamposDueno.add(lblNombreDueno);
+
+        txtNombreDueno.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                txtNombreDuenoActionPerformed(evt);
+            }
+        });
+        panelCamposDueno.add(txtNombreDueno);
+
+        lblTelefono.setText("Teléfono");
+        panelCamposDueno.add(lblTelefono);
+
+        txtTelefono.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                txtTelefonoActionPerformed(evt);
+            }
+        });
+        panelCamposDueno.add(txtTelefono);
+
+        lblEmail.setText("Email");
+        panelCamposDueno.add(lblEmail);
+
+        txtEmail.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                txtEmailActionPerformed(evt);
+            }
+        });
+        panelCamposDueno.add(txtEmail);
+
+        panelDuenos.add(panelCamposDueno, java.awt.BorderLayout.NORTH);
+
+        panelBotonesDueno.setLayout(new java.awt.GridLayout(1, 4));
+
+        btnAgregarDueno.setText("Agregar");
         btnAgregarDueno.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnAgregarDuenoActionPerformed(evt);
             }
         });
+        panelBotonesDueno.add(btnAgregarDueno);
+
+        btnBuscarDueno.setText("Buscar");
         btnBuscarDueno.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnBuscarDuenoActionPerformed(evt);
             }
         });
-        btnActualizarDueno.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                btnActualizarDuenoActionPerformed(evt);
-            }
-        });
+        panelBotonesDueno.add(btnBuscarDueno);
+
+        btnEliminarDueno.setText("Eliminar");
         btnEliminarDueno.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnEliminarDuenoActionPerformed(evt);
             }
         });
+        panelBotonesDueno.add(btnEliminarDueno);
 
+        btnActualizarDueno.setText("Actualizar");
+        btnActualizarDueno.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnActualizarDuenoActionPerformed(evt);
+            }
+        });
+        panelBotonesDueno.add(btnActualizarDueno);
+
+        panelDuenos.add(panelBotonesDueno, java.awt.BorderLayout.SOUTH);
+
+        tablaDuenos.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+
+            },
+            new String [] {
+                "ID", "Nombre", "Teléfono", "Email"
+            }
+        ));
+        scrollDuenos.setViewportView(tablaDuenos);
+
+        panelDuenos.add(scrollDuenos, java.awt.BorderLayout.CENTER);
+
+        tabsMenu.addTab("Dueños", panelDuenos);
+
+        panelMascotas.setLayout(new java.awt.BorderLayout());
+
+        panelCamposMascota.setLayout(new java.awt.GridLayout(7, 2));
+
+        lblIdMascota.setText("ID");
+        panelCamposMascota.add(lblIdMascota);
+        panelCamposMascota.add(txtIdMascota);
+
+        lblNombreMascota.setText("Nombre");
+        panelCamposMascota.add(lblNombreMascota);
+        panelCamposMascota.add(txtNombreMascota);
+
+        lblEdad.setText("Edad");
+        panelCamposMascota.add(lblEdad);
+        panelCamposMascota.add(txtEdad);
+
+        lblTipo.setText("Tipo");
+        panelCamposMascota.add(lblTipo);
+
+        cmbTipo.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Perro", "Gato" }));
+        cmbTipo.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                cmbTipoActionPerformed(evt);
+            }
+        });
+        panelCamposMascota.add(cmbTipo);
+
+        lblTamano.setText("Tamaño");
+        panelCamposMascota.add(lblTamano);
+
+        cmbTamano.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Pequeño", "Mediano", "Grande" }));
+        cmbTamano.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                cmbTamanoActionPerformed(evt);
+            }
+        });
+        panelCamposMascota.add(cmbTamano);
+
+        lblInterior.setText("Interior");
+        panelCamposMascota.add(lblInterior);
+
+        chkInterior.setText("Es de interior");
+        panelCamposMascota.add(chkInterior);
+
+        lblDueno.setText("Dueño");
+        panelCamposMascota.add(lblDueno);
+
+        panelCamposMascota.add(cmbDueno);
+        cmbDueno.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                cmbDuenoActionPerformed(evt);
+            }
+        });
+
+        panelMascotas.add(panelCamposMascota, java.awt.BorderLayout.NORTH);
+
+        panelAccionesMascota.setLayout(new java.awt.GridLayout(2, 1));
+
+        panelBotonesMascota.setLayout(new java.awt.GridLayout(1, 4));
+
+        btnAgregarMascota.setText("Agregar");
         btnAgregarMascota.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnAgregarMascotaActionPerformed(evt);
             }
         });
+        panelBotonesMascota.add(btnAgregarMascota);
+
+        btnBuscarMascota.setText("Buscar");
         btnBuscarMascota.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnBuscarMascotaActionPerformed(evt);
             }
         });
-        btnActualizarMascota.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                btnActualizarMascotaActionPerformed(evt);
-            }
-        });
+        panelBotonesMascota.add(btnBuscarMascota);
+
+        btnEliminarMascota.setText("Eliminar");
         btnEliminarMascota.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnEliminarMascotaActionPerformed(evt);
             }
         });
+        panelBotonesMascota.add(btnEliminarMascota);
+
+        btnActualizarMascota.setText("Actualizar");
+        btnActualizarMascota.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnActualizarMascotaActionPerformed(evt);
+            }
+        });
+        panelBotonesMascota.add(btnActualizarMascota);
+
+        panelAccionesMascota.add(panelBotonesMascota);
+
+        panelFiltro.setLayout(new java.awt.GridLayout(1, 3));
+
+        lblFiltroDueno.setText("Filtrar por dueño");
+        panelFiltro.add(lblFiltroDueno);
+
+        panelFiltro.add(cmbFiltroDueno);
+        cmbFiltroDueno.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                cmbFiltroDuenoActionPerformed(evt);
+            }
+        });
+
+        btnFiltrar.setText("Filtrar");
         btnFiltrar.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnFiltrarActionPerformed(evt);
             }
         });
+        panelFiltro.add(btnFiltrar);
 
+        panelAccionesMascota.add(panelFiltro);
+
+        panelMascotas.add(panelAccionesMascota, java.awt.BorderLayout.SOUTH);
+
+        tablaMascotas.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+
+            },
+            new String [] {
+                "ID", "Nombre", "Edad", "Tipo", "Tamaño/Interior", "Dueño", "Costo consulta"
+            }
+        ));
+        scrollMascotas.setViewportView(tablaMascotas);
+
+        panelMascotas.add(scrollMascotas, java.awt.BorderLayout.CENTER);
+
+        tabsMenu.addTab("Mascotas", panelMascotas);
+
+        panelAtenciones.setLayout(new java.awt.BorderLayout());
+
+        panelCamposAtencion.setLayout(new java.awt.GridLayout(5, 2));
+
+        lblIdAtencion.setText("ID");
+        panelCamposAtencion.add(lblIdAtencion);
+        panelCamposAtencion.add(txtIdAtencion);
+
+        lblFecha.setText("Fecha (AAAA-MM-DD)");
+        panelCamposAtencion.add(lblFecha);
+        panelCamposAtencion.add(txtFecha);
+
+        lblMotivo.setText("Motivo");
+        panelCamposAtencion.add(lblMotivo);
+        panelCamposAtencion.add(txtMotivo);
+
+        lblCosto.setText("Costo");
+        panelCamposAtencion.add(lblCosto);
+        panelCamposAtencion.add(txtCosto);
+
+        lblMascota.setText("Mascota");
+        panelCamposAtencion.add(lblMascota);
+
+        panelCamposAtencion.add(cmbMascota);
+        cmbMascota.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                cmbMascotaActionPerformed(evt);
+            }
+        });
+
+        panelAtenciones.add(panelCamposAtencion, java.awt.BorderLayout.NORTH);
+
+        panelBotonesAtencion.setLayout(new java.awt.GridLayout(1, 6));
+
+        btnAgregarAtencion.setText("Agregar");
         btnAgregarAtencion.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnAgregarAtencionActionPerformed(evt);
             }
         });
+        panelBotonesAtencion.add(btnAgregarAtencion);
+
+        btnBuscarAtencion.setText("Buscar");
         btnBuscarAtencion.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnBuscarAtencionActionPerformed(evt);
             }
         });
-        btnActualizarAtencion.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                btnActualizarAtencionActionPerformed(evt);
-            }
-        });
+        panelBotonesAtencion.add(btnBuscarAtencion);
+
+        btnEliminarAtencion.setText("Eliminar");
         btnEliminarAtencion.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnEliminarAtencionActionPerformed(evt);
             }
         });
+        panelBotonesAtencion.add(btnEliminarAtencion);
+
+        btnActualizarAtencion.setText("Actualizar");
+        btnActualizarAtencion.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnActualizarAtencionActionPerformed(evt);
+            }
+        });
+        panelBotonesAtencion.add(btnActualizarAtencion);
+
+        btnHistorialMascota.setText("Historial mascota");
         btnHistorialMascota.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnHistorialMascotaActionPerformed(evt);
             }
         });
+        panelBotonesAtencion.add(btnHistorialMascota);
+
+        btnMostrarTodasAtenciones.setText("Mostrar todas");
         btnMostrarTodasAtenciones.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnMostrarTodasAtencionesActionPerformed(evt);
             }
         });
+        panelBotonesAtencion.add(btnMostrarTodasAtenciones);
 
-        cmbTipo.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                actualizarCamposTipo();
+        panelAtenciones.add(panelBotonesAtencion, java.awt.BorderLayout.SOUTH);
+
+        tablaAtenciones.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+
+            },
+            new String [] {
+                "ID", "Fecha", "Motivo", "Costo", "Mascota"
             }
-        });
+        ));
+        scrollAtenciones.setViewportView(tablaAtenciones);
 
+        panelAtenciones.add(scrollAtenciones, java.awt.BorderLayout.CENTER);
+
+        tabsMenu.addTab("Atenciones", panelAtenciones);
+
+        getContentPane().add(tabsMenu);
+    }// </editor-fold>//GEN-END:initComponents
+
+    private void configurarMenu() {
         actualizarCamposTipo();
         refrescarTodo();
     }
@@ -336,7 +574,7 @@ public class Menu extends javax.swing.JFrame {
 
 
 
-    private void btnAgregarDuenoActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btnAgregarDuenoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnAgregarDuenoActionPerformed
         String nombre = txtNombreDueno.getText();
         String telefono = txtTelefono.getText();
         String email = txtEmail.getText();
@@ -354,9 +592,9 @@ public class Menu extends javax.swing.JFrame {
         } else {
             JOptionPane.showMessageDialog(null, "No se pudo agregar el registro");
         }
-    }
+    }//GEN-LAST:event_btnAgregarDuenoActionPerformed
 
-    private void btnBuscarDuenoActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btnBuscarDuenoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnBuscarDuenoActionPerformed
         try {
             int idDueno = Integer.parseInt(txtIdDueno.getText());
             Dueno dueno = duenoController.buscarPorId(idDueno);
@@ -372,9 +610,9 @@ public class Menu extends javax.swing.JFrame {
         } catch (NumberFormatException e) {
             JOptionPane.showMessageDialog(null, "Ingresa un ID numérico.");
         }
-    }
+    }//GEN-LAST:event_btnBuscarDuenoActionPerformed
 
-    private void btnEliminarDuenoActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btnEliminarDuenoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnEliminarDuenoActionPerformed
         try {
             int idDueno = Integer.parseInt(txtIdDueno.getText());
             if (duenoController.eliminar(idDueno)) {
@@ -386,10 +624,10 @@ public class Menu extends javax.swing.JFrame {
         } catch (NumberFormatException e) {
             JOptionPane.showMessageDialog(null, "Ingresa un ID numérico.");
         }
-    }
+    }//GEN-LAST:event_btnEliminarDuenoActionPerformed
 
 
-    private void btnAgregarMascotaActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btnAgregarMascotaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnAgregarMascotaActionPerformed
         String nombre = txtNombreMascota.getText();
         String edadTexto = txtEdad.getText();
 
@@ -427,9 +665,9 @@ public class Menu extends javax.swing.JFrame {
         } catch (NumberFormatException e) {
             JOptionPane.showMessageDialog(null, "La edad debe ser un número.");
         }
-    }
+    }//GEN-LAST:event_btnAgregarMascotaActionPerformed
 
-    private void btnBuscarMascotaActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btnBuscarMascotaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnBuscarMascotaActionPerformed
         try {
             int idMascota = Integer.parseInt(txtIdMascota.getText());
             Mascota mascota = mascotaController.buscarPorId(idMascota);
@@ -455,7 +693,7 @@ public class Menu extends javax.swing.JFrame {
         } catch (NumberFormatException e) {
             JOptionPane.showMessageDialog(null, "Ingresa un ID numérico.");
         }
-    }
+    }//GEN-LAST:event_btnBuscarMascotaActionPerformed
 
     private void seleccionarDueno(int idDueno) {
         ArrayList<Dueno> duenos = duenoController.listar();
@@ -468,7 +706,7 @@ public class Menu extends javax.swing.JFrame {
         }
     }
 
-    private void btnEliminarMascotaActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btnEliminarMascotaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnEliminarMascotaActionPerformed
         try {
             int idMascota = Integer.parseInt(txtIdMascota.getText());
             if (mascotaController.eliminar(idMascota)) {
@@ -480,9 +718,9 @@ public class Menu extends javax.swing.JFrame {
         } catch (NumberFormatException e) {
             JOptionPane.showMessageDialog(null, "Ingresa un ID numérico.");
         }
-    }
+    }//GEN-LAST:event_btnEliminarMascotaActionPerformed
 
-    private void btnFiltrarActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btnFiltrarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnFiltrarActionPerformed
         Dueno dueno = (Dueno) cmbFiltroDueno.getSelectedItem();
 
         if (dueno == null || dueno.getIdDueno() == 0) {
@@ -491,10 +729,10 @@ public class Menu extends javax.swing.JFrame {
             refrescarMascotas(
                     mascotaController.listarPorDueno(dueno.getIdDueno()));
         }
-    }
+    }//GEN-LAST:event_btnFiltrarActionPerformed
 
 
-    private void btnAgregarAtencionActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btnAgregarAtencionActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnAgregarAtencionActionPerformed
         String fechaTexto = txtFecha.getText();
         String motivo = txtMotivo.getText();
         String costoTexto = txtCosto.getText();
@@ -529,9 +767,9 @@ public class Menu extends javax.swing.JFrame {
             JOptionPane.showMessageDialog(null,
                     "La fecha debe tener formato AAAA-MM-DD.");
         }
-    }
+    }//GEN-LAST:event_btnAgregarAtencionActionPerformed
 
-    private void btnBuscarAtencionActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btnBuscarAtencionActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnBuscarAtencionActionPerformed
         try {
             int idAtencion = Integer.parseInt(txtIdAtencion.getText());
             Atencion atencion = atencionController.buscarPorId(idAtencion);
@@ -548,7 +786,7 @@ public class Menu extends javax.swing.JFrame {
         } catch (NumberFormatException e) {
             JOptionPane.showMessageDialog(null, "Ingresa un ID numérico.");
         }
-    }
+    }//GEN-LAST:event_btnBuscarAtencionActionPerformed
 
     private void seleccionarMascota(int idMascota) {
         ArrayList<Mascota> mascotas = mascotaController.listar();
@@ -561,7 +799,7 @@ public class Menu extends javax.swing.JFrame {
         }
     }
 
-    private void btnEliminarAtencionActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btnEliminarAtencionActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnEliminarAtencionActionPerformed
         try {
             int idAtencion = Integer.parseInt(txtIdAtencion.getText());
             if (atencionController.eliminar(idAtencion)) {
@@ -573,9 +811,9 @@ public class Menu extends javax.swing.JFrame {
         } catch (NumberFormatException e) {
             JOptionPane.showMessageDialog(null, "Ingresa un ID numérico.");
         }
-    }
+    }//GEN-LAST:event_btnEliminarAtencionActionPerformed
 
-    private void btnHistorialMascotaActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btnHistorialMascotaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnHistorialMascotaActionPerformed
         Mascota mascota = (Mascota) cmbMascota.getSelectedItem();
 
         if (mascota == null) {
@@ -586,13 +824,13 @@ public class Menu extends javax.swing.JFrame {
         ArrayList<Atencion> historial = atencionController.historialMascota(
                 mascota.getIdMascota());
         refrescarAtenciones(historial);
-    }
+    }//GEN-LAST:event_btnHistorialMascotaActionPerformed
 
-    private void btnMostrarTodasAtencionesActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btnMostrarTodasAtencionesActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnMostrarTodasAtencionesActionPerformed
         refrescarAtenciones(atencionController.listar());
-    }
+    }//GEN-LAST:event_btnMostrarTodasAtencionesActionPerformed
 
-    private void btnActualizarDuenoActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btnActualizarDuenoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnActualizarDuenoActionPerformed
         if (tablaDuenos.isEditing()) {
             tablaDuenos.getCellEditor().stopCellEditing();
         }
@@ -623,9 +861,9 @@ public class Menu extends javax.swing.JFrame {
         } else {
             JOptionPane.showMessageDialog(null, "Registro actualizado");
         }
-    }
+    }//GEN-LAST:event_btnActualizarDuenoActionPerformed
 
-    private void btnActualizarMascotaActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btnActualizarMascotaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnActualizarMascotaActionPerformed
         if (tablaMascotas.isEditing()) {
             tablaMascotas.getCellEditor().stopCellEditing();
         }
@@ -679,9 +917,9 @@ public class Menu extends javax.swing.JFrame {
                     "La edad debe ser un número.");
             refrescarMascotas(mascotaController.listar());
         }
-    }
+    }//GEN-LAST:event_btnActualizarMascotaActionPerformed
 
-    private void btnActualizarAtencionActionPerformed(java.awt.event.ActionEvent evt) {
+    private void btnActualizarAtencionActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnActualizarAtencionActionPerformed
         if (tablaAtenciones.isEditing()) {
             tablaAtenciones.getCellEditor().stopCellEditing();
         }
@@ -731,7 +969,7 @@ public class Menu extends javax.swing.JFrame {
                     "La fecha debe tener formato AAAA-MM-DD.");
             refrescarAtenciones(atencionController.listar());
         }
-    }
+    }//GEN-LAST:event_btnActualizarAtencionActionPerformed
 
     private void actualizarCamposTipo() {
         boolean esPerro = cmbTipo.getSelectedIndex() == 0;
@@ -739,159 +977,122 @@ public class Menu extends javax.swing.JFrame {
         chkInterior.setEnabled(!esPerro);
     }
 
-    @SuppressWarnings("unchecked")
-    // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
-    private void initComponents() {
-        setLayout(new BorderLayout());
-        tabsMenu = new JTabbedPane();
-        panelDuenos = new JPanel(new BorderLayout());
-        panelMascotas = new JPanel(new BorderLayout());
-        panelAtenciones = new JPanel(new BorderLayout());
 
-        panelCamposDueno = new JPanel(new GridLayout(4, 2, 8, 8));
-        lblIdDueno = new JLabel("ID (solo para buscar o eliminar)");
-        txtIdDueno = new JTextField();
-        lblNombreDueno = new JLabel("Nombre");
-        txtNombreDueno = new JTextField();
-        lblTelefono = new JLabel("Teléfono");
-        txtTelefono = new JTextField();
-        lblEmail = new JLabel("Email");
-        txtEmail = new JTextField();
-        panelCamposDueno.add(lblIdDueno);
-        panelCamposDueno.add(txtIdDueno);
-        panelCamposDueno.add(lblNombreDueno);
-        panelCamposDueno.add(txtNombreDueno);
-        panelCamposDueno.add(lblTelefono);
-        panelCamposDueno.add(txtTelefono);
-        panelCamposDueno.add(lblEmail);
-        panelCamposDueno.add(txtEmail);
+    private void cmbTipoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_cmbTipoActionPerformed
+        actualizarCamposTipo();
+    }//GEN-LAST:event_cmbTipoActionPerformed
 
-        panelBotonesDueno = new JPanel(new GridLayout(1, 4, 8, 8));
-        btnAgregarDueno = new JButton("Agregar");
-        btnBuscarDueno = new JButton("Buscar");
-        btnEliminarDueno = new JButton("Eliminar");
-        btnActualizarDueno = new JButton("Actualizar");
-        panelBotonesDueno.add(btnAgregarDueno);
-        panelBotonesDueno.add(btnBuscarDueno);
-        panelBotonesDueno.add(btnEliminarDueno);
-        panelBotonesDueno.add(btnActualizarDueno);
+    private void cmbTamanoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_cmbTamanoActionPerformed
+    }//GEN-LAST:event_cmbTamanoActionPerformed
 
-        tablaDuenos = new JTable(new DefaultTableModel(
-                new Object[][]{}, new String[]{"ID", "Nombre", "Teléfono", "Email"}
-        ));
-        scrollDuenos = new JScrollPane(tablaDuenos);
-        panelDuenos.add(panelCamposDueno, BorderLayout.NORTH);
-        panelDuenos.add(panelBotonesDueno, BorderLayout.SOUTH);
-        panelDuenos.add(scrollDuenos, BorderLayout.CENTER);
-        tabsMenu.addTab("Dueños", panelDuenos);
+    private void cmbDuenoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_cmbDuenoActionPerformed
+    }//GEN-LAST:event_cmbDuenoActionPerformed
 
-        panelCamposMascota = new JPanel(new GridLayout(7, 2, 8, 8));
-        lblIdMascota = new JLabel("ID (solo para buscar o eliminar)");
-        txtIdMascota = new JTextField();
-        lblNombreMascota = new JLabel("Nombre");
-        txtNombreMascota = new JTextField();
-        lblEdad = new JLabel("Edad");
-        txtEdad = new JTextField();
-        lblTipo = new JLabel("Tipo");
-        cmbTipo = new JComboBox<>(new String[]{"Perro", "Gato"});
-        lblTamano = new JLabel("Tamaño");
-        cmbTamano = new JComboBox<>(new String[]{"Pequeño", "Mediano", "Grande"});
-        lblInterior = new JLabel("Interior");
-        chkInterior = new JCheckBox("Es de interior");
-        lblDueno = new JLabel("Dueño");
-        cmbDueno = new JComboBox<>();
-        panelCamposMascota.add(lblIdMascota);
-        panelCamposMascota.add(txtIdMascota);
-        panelCamposMascota.add(lblNombreMascota);
-        panelCamposMascota.add(txtNombreMascota);
-        panelCamposMascota.add(lblEdad);
-        panelCamposMascota.add(txtEdad);
-        panelCamposMascota.add(lblTipo);
-        panelCamposMascota.add(cmbTipo);
-        panelCamposMascota.add(lblTamano);
-        panelCamposMascota.add(cmbTamano);
-        panelCamposMascota.add(lblInterior);
-        panelCamposMascota.add(chkInterior);
-        panelCamposMascota.add(lblDueno);
-        panelCamposMascota.add(cmbDueno);
+    private void cmbFiltroDuenoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_cmbFiltroDuenoActionPerformed
+    }//GEN-LAST:event_cmbFiltroDuenoActionPerformed
 
-        panelBotonesMascota = new JPanel(new GridLayout(1, 4, 8, 8));
-        btnAgregarMascota = new JButton("Agregar");
-        btnBuscarMascota = new JButton("Buscar");
-        btnEliminarMascota = new JButton("Eliminar");
-        btnActualizarMascota = new JButton("Actualizar");
-        panelBotonesMascota.add(btnAgregarMascota);
-        panelBotonesMascota.add(btnBuscarMascota);
-        panelBotonesMascota.add(btnEliminarMascota);
-        panelBotonesMascota.add(btnActualizarMascota);
+    private void cmbMascotaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_cmbMascotaActionPerformed
+    }//GEN-LAST:event_cmbMascotaActionPerformed
+    private void txtIdDuenoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtIdDuenoActionPerformed
+    }//GEN-LAST:event_txtIdDuenoActionPerformed
 
-        panelFiltro = new JPanel(new GridLayout(1, 3, 8, 8));
-        lblFiltroDueno = new JLabel("Filtrar por dueño");
-        cmbFiltroDueno = new JComboBox<>();
-        btnFiltrar = new JButton("Filtrar");
-        panelFiltro.add(lblFiltroDueno);
-        panelFiltro.add(cmbFiltroDueno);
-        panelFiltro.add(btnFiltrar);
+    private void txtNombreDuenoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtNombreDuenoActionPerformed
+    }//GEN-LAST:event_txtNombreDuenoActionPerformed
 
-        panelAccionesMascota = new JPanel(new GridLayout(2, 1, 8, 8));
-        panelAccionesMascota.add(panelBotonesMascota);
-        panelAccionesMascota.add(panelFiltro);
+    private void txtTelefonoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtTelefonoActionPerformed
+    }//GEN-LAST:event_txtTelefonoActionPerformed
 
-        tablaMascotas = new JTable(new DefaultTableModel(
-                new Object[][]{}, new String[]{"ID", "Nombre", "Edad", "Tipo", "Tamaño/Interior", "Dueño", "Costo consulta"}
-        ));
-        scrollMascotas = new JScrollPane(tablaMascotas);
-        panelMascotas.add(panelCamposMascota, BorderLayout.NORTH);
-        panelMascotas.add(panelAccionesMascota, BorderLayout.SOUTH);
-        panelMascotas.add(scrollMascotas, BorderLayout.CENTER);
-        tabsMenu.addTab("Mascotas", panelMascotas);
+    private void txtEmailActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtEmailActionPerformed
+    }//GEN-LAST:event_txtEmailActionPerformed
 
-        panelCamposAtencion = new JPanel(new GridLayout(5, 2, 8, 8));
-        lblIdAtencion = new JLabel("ID (solo para buscar o eliminar)");
-        txtIdAtencion = new JTextField();
-        lblFecha = new JLabel("Fecha (AAAA-MM-DD)");
-        txtFecha = new JTextField();
-        lblMotivo = new JLabel("Motivo");
-        txtMotivo = new JTextField();
-        lblCosto = new JLabel("Costo");
-        txtCosto = new JTextField();
-        lblMascota = new JLabel("Mascota");
-        cmbMascota = new JComboBox<>();
-        panelCamposAtencion.add(lblIdAtencion);
-        panelCamposAtencion.add(txtIdAtencion);
-        panelCamposAtencion.add(lblFecha);
-        panelCamposAtencion.add(txtFecha);
-        panelCamposAtencion.add(lblMotivo);
-        panelCamposAtencion.add(txtMotivo);
-        panelCamposAtencion.add(lblCosto);
-        panelCamposAtencion.add(txtCosto);
-        panelCamposAtencion.add(lblMascota);
-        panelCamposAtencion.add(cmbMascota);
+    private void txtIdMascotaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtIdMascotaActionPerformed
+    }//GEN-LAST:event_txtIdMascotaActionPerformed
 
-        panelBotonesAtencion = new JPanel(new GridLayout(1, 6, 8, 8));
-        btnAgregarAtencion = new JButton("Agregar");
-        btnBuscarAtencion = new JButton("Buscar");
-        btnEliminarAtencion = new JButton("Eliminar");
-        btnActualizarAtencion = new JButton("Actualizar");
-        btnHistorialMascota = new JButton("Historial mascota");
-        btnMostrarTodasAtenciones = new JButton("Mostrar todas");
-        panelBotonesAtencion.add(btnAgregarAtencion);
-        panelBotonesAtencion.add(btnBuscarAtencion);
-        panelBotonesAtencion.add(btnEliminarAtencion);
-        panelBotonesAtencion.add(btnActualizarAtencion);
-        panelBotonesAtencion.add(btnHistorialMascota);
-        panelBotonesAtencion.add(btnMostrarTodasAtenciones);
+    private void txtNombreMascotaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtNombreMascotaActionPerformed
+    }//GEN-LAST:event_txtNombreMascotaActionPerformed
 
-        tablaAtenciones = new JTable(new DefaultTableModel(
-                new Object[][]{}, new String[]{"ID", "Fecha", "Motivo", "Costo", "Mascota"}
-        ));
-        scrollAtenciones = new JScrollPane(tablaAtenciones);
-        panelAtenciones.add(panelCamposAtencion, BorderLayout.NORTH);
-        panelAtenciones.add(panelBotonesAtencion, BorderLayout.SOUTH);
-        panelAtenciones.add(scrollAtenciones, BorderLayout.CENTER);
-        tabsMenu.addTab("Atenciones", panelAtenciones);
+    private void txtEdadActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtEdadActionPerformed
+    }//GEN-LAST:event_txtEdadActionPerformed
 
-        add(tabsMenu, BorderLayout.CENTER);
-    }
-    // </editor-fold>//GEN-END:initComponents
+    private void txtIdAtencionActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtIdAtencionActionPerformed
+    }//GEN-LAST:event_txtIdAtencionActionPerformed
+
+    private void txtFechaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtFechaActionPerformed
+    }//GEN-LAST:event_txtFechaActionPerformed
+
+    private void txtMotivoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtMotivoActionPerformed
+    }//GEN-LAST:event_txtMotivoActionPerformed
+
+    private void txtCostoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtCostoActionPerformed
+    }//GEN-LAST:event_txtCostoActionPerformed
+
+    // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton btnActualizarAtencion;
+    private javax.swing.JButton btnActualizarDueno;
+    private javax.swing.JButton btnActualizarMascota;
+    private javax.swing.JButton btnAgregarAtencion;
+    private javax.swing.JButton btnAgregarDueno;
+    private javax.swing.JButton btnAgregarMascota;
+    private javax.swing.JButton btnBuscarAtencion;
+    private javax.swing.JButton btnBuscarDueno;
+    private javax.swing.JButton btnBuscarMascota;
+    private javax.swing.JButton btnEliminarAtencion;
+    private javax.swing.JButton btnEliminarDueno;
+    private javax.swing.JButton btnEliminarMascota;
+    private javax.swing.JButton btnFiltrar;
+    private javax.swing.JButton btnHistorialMascota;
+    private javax.swing.JButton btnMostrarTodasAtenciones;
+    private javax.swing.JCheckBox chkInterior;
+    private javax.swing.JComboBox<model.Dueno> cmbDueno;
+    private javax.swing.JComboBox<model.Dueno> cmbFiltroDueno;
+    private javax.swing.JComboBox<model.Mascota> cmbMascota;
+    private javax.swing.JComboBox<String> cmbTamano;
+    private javax.swing.JComboBox<String> cmbTipo;
+    private javax.swing.JLabel lblCosto;
+    private javax.swing.JLabel lblDueno;
+    private javax.swing.JLabel lblEdad;
+    private javax.swing.JLabel lblEmail;
+    private javax.swing.JLabel lblFecha;
+    private javax.swing.JLabel lblFiltroDueno;
+    private javax.swing.JLabel lblIdAtencion;
+    private javax.swing.JLabel lblIdDueno;
+    private javax.swing.JLabel lblIdMascota;
+    private javax.swing.JLabel lblInterior;
+    private javax.swing.JLabel lblMascota;
+    private javax.swing.JLabel lblMotivo;
+    private javax.swing.JLabel lblNombreDueno;
+    private javax.swing.JLabel lblNombreMascota;
+    private javax.swing.JLabel lblTamano;
+    private javax.swing.JLabel lblTelefono;
+    private javax.swing.JLabel lblTipo;
+    private javax.swing.JPanel panelAccionesMascota;
+    private javax.swing.JPanel panelAtenciones;
+    private javax.swing.JPanel panelBotonesAtencion;
+    private javax.swing.JPanel panelBotonesDueno;
+    private javax.swing.JPanel panelBotonesMascota;
+    private javax.swing.JPanel panelCamposAtencion;
+    private javax.swing.JPanel panelCamposDueno;
+    private javax.swing.JPanel panelCamposMascota;
+    private javax.swing.JPanel panelDuenos;
+    private javax.swing.JPanel panelFiltro;
+    private javax.swing.JPanel panelMascotas;
+    private javax.swing.JScrollPane scrollAtenciones;
+    private javax.swing.JScrollPane scrollDuenos;
+    private javax.swing.JScrollPane scrollMascotas;
+    private javax.swing.JTable tablaAtenciones;
+    private javax.swing.JTable tablaDuenos;
+    private javax.swing.JTable tablaMascotas;
+    private javax.swing.JTabbedPane tabsMenu;
+    private javax.swing.JTextField txtCosto;
+    private javax.swing.JTextField txtEdad;
+    private javax.swing.JTextField txtEmail;
+    private javax.swing.JTextField txtFecha;
+    private javax.swing.JTextField txtIdAtencion;
+    private javax.swing.JTextField txtIdDueno;
+    private javax.swing.JTextField txtIdMascota;
+    private javax.swing.JTextField txtMotivo;
+    private javax.swing.JTextField txtNombreDueno;
+    private javax.swing.JTextField txtNombreMascota;
+    private javax.swing.JTextField txtTelefono;
+    // End of variables declaration//GEN-END:variables
 }
